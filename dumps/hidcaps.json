@@ -1,0 +1,135 @@
+[
+ {
+  "path": "\\\\?\\hid#vid_19f7&pid_0003&mi_03&col01#<instance>&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+  "usagePage": "0xc",
+  "usage": "0x1",
+  "inLen": 16,
+  "outLen": 16,
+  "featLen": 0,
+  "items": [
+   {
+    "rt": "in",
+    "kind": "btn",
+    "page": "0xc",
+    "rid": 1,
+    "usage": "0xea",
+    "abs": 1
+   },
+   {
+    "rt": "in",
+    "kind": "btn",
+    "page": "0xc",
+    "rid": 1,
+    "usage": "0xe9",
+    "abs": 1
+   },
+   {
+    "rt": "in",
+    "kind": "btn",
+    "page": "0xc",
+    "rid": 1,
+    "usage": "0xe2",
+    "abs": 0
+   },
+   {
+    "rt": "in",
+    "kind": "btn",
+    "page": "0xc",
+    "rid": 1,
+    "usage": "0xb7",
+    "abs": 0
+   },
+   {
+    "rt": "in",
+    "kind": "btn",
+    "page": "0xc",
+    "rid": 1,
+    "usage": "0xb6",
+    "abs": 0
+   },
+   {
+    "rt": "in",
+    "kind": "btn",
+    "page": "0xc",
+    "rid": 1,
+    "usage": "0xb5",
+    "abs": 0
+   },
+   {
+    "rt": "in",
+    "kind": "btn",
+    "page": "0xc",
+    "rid": 1,
+    "usage": "0xcd",
+    "abs": 0
+   },
+   {
+    "rt": "in",
+    "kind": "btn",
+    "page": "0x1ff",
+    "rid": 1,
+    "usage": "0x1",
+    "abs": 0
+   },
+   {
+    "rt": "in",
+    "kind": "btn",
+    "page": "0xc",
+    "rid": 1,
+    "usage": "0x0",
+    "abs": 0
+   },
+   {
+    "rt": "in",
+    "kind": "val",
+    "page": "0xc",
+    "rid": 1,
+    "usage": "0x0",
+    "bits": 8,
+    "count": 2,
+    "lmin": 0,
+    "lmax": 1
+   },
+   {
+    "rt": "in",
+    "kind": "val",
+    "page": "0x7ff",
+    "rid": 1,
+    "usage": "0x1",
+    "bits": 8,
+    "count": 11,
+    "lmin": 0,
+    "lmax": 1
+   },
+   {
+    "rt": "out",
+    "kind": "val",
+    "page": "0x7ff",
+    "rid": 1,
+    "usage": "0x0",
+    "bits": 8,
+    "count": 15,
+    "lmin": 0,
+    "lmax": 1
+   }
+  ]
+ },
+ {
+  "path": "\\\\?\\hid#vid_19f7&pid_0003&mi_03&col02#<instance>&0001#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+  "usagePage": "0xb",
+  "usage": "0x5",
+  "inLen": 2,
+  "outLen": 0,
+  "featLen": 0,
+  "items": [
+   {
+    "rt": "in",
+    "kind": "btn",
+    "page": "0xb",
+    "rid": 2,
+    "usage": "0x20",
+    "abs": 1
+   }
+  ]
+ }
+]

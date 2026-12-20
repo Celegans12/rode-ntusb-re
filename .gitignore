@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+dl/
+work/
+dumps/*.npy
+*.wav
